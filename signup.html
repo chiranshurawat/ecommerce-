@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account - ModaMarket</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="auth-page">
+    <header class="site-header auth-header">
+        <a href="/" class="brand-link">ModaMarket</a>
+    </header>
+
+    <main class="auth-layout">
+        <div class="auth-card">
+            <div class="auth-intro">
+                <p class="eyebrow">Create your account</p>
+                <h1>Join ModaMarket</h1>
+                <p>Start shopping smarter with a personalized experience.</p>
+            </div>
+            <form class="auth-form" method="POST">
+                <label>
+                    Full name
+                    <input type="text" name="name" placeholder="Your name" required>
+                </label>
+
+                <label>
+                    Email address
+                    <input type="email" name="email" placeholder="name@example.com" required>
+                </label>
+
+                <label>
+                    Password
+                    <input type="password" name="password" placeholder="Create password" required>
+                </label>
+
+                <button class="button button--primary" type="submit">Create account</button>
+            </form>
+            <p class="auth-footer">Already have an account? <a href="/login">Sign in</a></p>
+        </div>
+    </main>
+</body>
+
+</html>

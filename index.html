@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaMarket | Modern Ecommerce</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="site-brand">
+            <a href="/" class="brand-link">ModaMarket</a>
+            <p class="brand-subtitle">Quality products. Smart shopping. Delivered fast.</p>
+        </div>
+        <nav class="site-nav">
+            <a href="/">Home</a>
+            <a href="/signup">Create account</a>
+            <a href="/login" class="button button--secondary">Sign in</a>
+        </nav>
+    </header>
+
+    <main class="page-grid">
+        <section class="hero animate-section">
+            <div class="hero-copy">
+                <span class="eyebrow">Discover your next favorite item</span>
+                <h1>Shop premium finds across every category.</h1>
+                <p>From latest tech to curated fashion, explore trending collections tailored for your lifestyle.</p>
+                <div class="hero-actions">
+                    <button class="button button--primary" type="button" onclick="scrollToProducts()">Shop Featured</button>
+                    <a class="hero-link" href="/signup">Start free account</a>
+                </div>
+                <div id="hero-carousel" class="hero-carousel"></div>
+            </div>
+            <div class="hero-visual"></div>
+        </section>
+
+        <div class="content-column">
+            <section class="category-section animate-section">
+                <div class="section-heading">
+                    <h2>Shop by category</h2>
+                    <p>Filter products by curated collections and discover what’s trending.</p>
+                </div>
+                <div id="category-list" class="category-list"></div>
+                <div id="category-cards" class="category-grid"></div>
+            </section>
+
+            <section class="products-section animate-section">
+                <div class="products-header">
+                    <div>
+                        <h2>Featured products</h2>
+                        <p id="category-description">Browse our top selections across categories.</p>
+                    </div>
+                    <div id="product-count" class="product-count"></div>
+                </div>
+                <div id="products-container" class="products-grid"></div>
+            </section>
+        </div>
+
+        <aside class="cart-panel animate-section">
+            <div class="cart-panel__header">
+                <div>
+                    <p class="eyebrow">Shopping cart</p>
+                    <h2>Your order summary</h2>
+                </div>
+                <span id="cart-count" class="cart-badge">0</span>
+            </div>
+            <div id="cart-container" class="cart-panel__body"></div>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 ModaMarket. A modern ecommerce experience built for your business.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
